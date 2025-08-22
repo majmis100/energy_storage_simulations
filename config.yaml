@@ -1,0 +1,4 @@
+share_solar: 0.2
+share_wind: 0.8
+share_onshore: 0.3
+share_offshore: 0.7
