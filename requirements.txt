@@ -3,4 +3,6 @@ numpy
 matplotlib
 pandas
 numba
+pyarrow
 openpyxl
+PyYAML
